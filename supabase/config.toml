@@ -1,0 +1,10 @@
+project_id = "fflkmobryudiattvsbxr"
+
+[functions.ai-assistant]
+verify_jwt = false
+
+[functions.ai-attendance-analysis] 
+verify_jwt = false
+
+[functions.ai-face-verification]
+verify_jwt = false
