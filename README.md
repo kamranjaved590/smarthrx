@@ -42,7 +42,7 @@ Supabase Edge Functions read their secrets from Supabase project secrets (for ex
 
 ## Screenshots
 
-> TODO: Add 2–3 real screenshots here (home/dashboard, main feature, mobile view) before featuring this project.
+![SmartHRX dashboard preview](docs/screenshots/preview.jpg)
 
 ## Author
 
